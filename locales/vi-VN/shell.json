@@ -1,1 +1,135 @@
-
+{
+  "loadingProcesses": "Đang đọc tiến trình…",
+  "nav": {
+    "expand": "Mở rộng thanh điều hướng",
+    "collapse": "Thu gọn thanh điều hướng",
+    "resize": "Đổi kích thước thanh điều hướng"
+  },
+  "page": {
+    "processes": "Tiến trình",
+    "performance": "Hiệu năng",
+    "services": "Dịch vụ",
+    "startup": "Khởi động",
+    "network": "Kết nối",
+    "history": "Lịch sử",
+    "components": "Thành phần",
+    "settings": "Cài đặt",
+    "about": "Giới thiệu"
+  },
+  "pageTitle": "{page} (Ctrl+{key})",
+  "elevation": {
+    "admin": "Quản trị viên",
+    "service": "Dịch vụ đặc quyền",
+    "standard": "Người dùng tiêu chuẩn"
+  },
+  "interval": {
+    "label": "Tốc độ làm mới",
+    "option": "Mỗi {seconds} giây"
+  },
+  "background": {
+    "notice": {
+      "minimized": "Khi cửa sổ được thu nhỏ, Argus đã làm mới mỗi {to} giây thay vì {from} giây để tiết kiệm tài nguyên.",
+      "tray": "Khi Argus ở khay hệ thống, ứng dụng đã làm mới mỗi {to} giây thay vì {from} giây để tiết kiệm tài nguyên.",
+      "adjust": "Điều chỉnh",
+      "quiet": "Đừng nhắc lại"
+    }
+  },
+  "pause": "Tạm dừng cập nhật",
+  "resume": "Tiếp tục cập nhật",
+  "window": {
+    "onTop": "Luôn ở trên cùng",
+    "onTopOff": "Tắt luôn ở trên cùng"
+  },
+  "more": {
+    "label": "Thêm thao tác",
+    "runTask": "Chạy tác vụ mới…",
+    "fileLock": "Tìm tiến trình đang dùng tệp…",
+    "fileLockDetail": "Hoặc kéo thả tệp",
+    "rules": "Quy tắc tiến trình…",
+    "exportCsv": "Xuất trang hiện tại ra CSV…",
+    "csvFile": "Tệp CSV",
+    "csvSaved": "Đã xuất tệp CSV.",
+    "csvFailed": "Không thể lưu tệp CSV. Kiểm tra xem thư mục có thể ghi được và tệp không đang được sử dụng.",
+    "csvRows": {
+      "one": "{count} hàng",
+      "other": "{count} hàng"
+    }
+  },
+  "details": {
+    "label": "Ngăn chi tiết",
+    "mode": {
+      "open": "Luôn hiện",
+      "auto": "Hiện khi chọn tiến trình",
+      "closed": "Ẩn"
+    },
+    "current": "Ngăn chi tiết: {mode}",
+    "next": "Nhấp để “{mode}”; nhấp chuột phải để chọn"
+  },
+  "search": {
+    "processes": "Tìm tên, PID, đường dẫn hoặc dịch vụ",
+    "short": "Tìm kiếm",
+    "clear": "Xóa tìm kiếm",
+    "suggest": {
+      "fields": "Trường lọc",
+      "values": "Giá trị cho {field}:",
+      "hint": "Dấu cách cho VÀ (AND), | cho HOẶC (OR) · Tab để tự hoàn thành",
+      "window": "Tiêu đề cửa sổ",
+      "user": "Người dùng",
+      "port": "Cổng cục bộ hoặc từ xa",
+      "address": "Địa chỉ cục bộ hoặc từ xa",
+      "account": "Tài khoản đăng nhập",
+      "entry": "Tên mục",
+      "frozen": "Bị đóng băng"
+    }
+  },
+  "viewMode": {
+    "apps": {
+      "label": "Ứng dụng"
+    },
+    "tree": {
+      "label": "Cây"
+    },
+    "list": {
+      "label": "Danh sách"
+    },
+    "treemap": {
+      "label": "Phân bổ"
+    }
+  },
+  "status": {
+    "threads": "Luồng",
+    "handles": "Handle",
+    "cached": "Bộ nhớ đệm",
+    "pagedPool": "Vùng nhớ phân trang",
+    "uptime": "Thời gian hoạt động",
+    "boot": "Khởi động hệ thống",
+    "availableMemory": "Bộ nhớ khả dụng",
+    "dedicated": "Bộ nhớ GPU chuyên dụng",
+    "runtime": "Thời lượng pin còn lại",
+    "orderHeld": "Đã tạm dừng sắp xếp",
+    "orderHeldHint": "Con trỏ đang ở trên danh sách tiến trình: các hàng giữ nguyên vị trí trong khi chỉ số cập nhật, và sẽ sắp xếp lại khi con trỏ rời khỏi danh sách.",
+    "paused": "Đã tạm dừng cập nhật",
+    "holdHint": "Giữ Ctrl trên trang Tiến trình hoặc Hiệu năng để tạm dừng nhanh",
+    "interval": "Cập nhật mỗi {seconds} giây",
+    "version": "v{version}",
+    "versionHint": "Argus {version} · {build}\nNhấp để xem điểm mới trong phiên bản này; nhấp chuột phải để sao chép số phiên bản"
+  },
+  "star": {
+    "title": "Tặng sao cho Argus trên GitHub",
+    "body": "Argus hoàn toàn miễn phí và mã nguồn mở. Một ngôi sao trên GitHub giúp nhiều người biết đến dự án hơn và duy trì việc phát triển.",
+    "open": "Tặng sao trên GitHub",
+    "quiet": "Đừng nhắc lại",
+    "settings": "Mở Cài đặt"
+  },
+  "portable": {
+    "title": "Đây là phiên bản di động",
+    "body": "Bản di động không có cập nhật trong ứng dụng, lối tắt menu Start hay mục gỡ cài đặt Windows. Nếu bạn bật dịch vụ đặc quyền, khởi động với quyền quản trị viên hoặc thay thế Trình quản lý tác vụ, hãy dọn dẹp chúng trong Cài đặt trước khi xóa tệp thực thi; nên dùng trình cài đặt cho nhu cầu hằng ngày (cài đặt và lịch sử sẽ được giữ nguyên).",
+    "website": "Tải từ trang web",
+    "github": "Tải từ GitHub"
+  },
+  "pickWindow": {
+    "label": "Tìm tiến trình của cửa sổ",
+    "hint": "Nhấn và kéo vào một cửa sổ, sau đó thả ra để tìm tiến trình của nó",
+    "dragNotice": "Nhấn và kéo tâm ngắm vào cửa sổ mục tiêu, sau đó thả ra để tìm tiến trình của nó."
+  }
+}
