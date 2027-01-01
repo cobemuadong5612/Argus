@@ -1,1 +1,88 @@
-
+{
+  "state": {
+    "running": "Đang chạy",
+    "stopped": "Đã dừng",
+    "startPending": "Đang khởi động",
+    "stopPending": "Đang dừng lại",
+    "paused": "Đã tạm dừng",
+    "pausePending": "Đang tạm dừng",
+    "continuePending": "Đang tiếp tục"
+  },
+  "startType": {
+    "auto": "Tự động",
+    "autoDelayed": "Tự động (Khởi động trễ)",
+    "manual": "Thủ công",
+    "disabled": "Đã tắt",
+    "boot": "Khi khởi động máy (Boot)",
+    "system": "Hệ thống (System)",
+    "pending": "{type} sau khi khởi động lại"
+  },
+  "filter": {
+    "all": "Tất cả",
+    "running": "Đang chạy",
+    "stopped": "Đã dừng"
+  },
+  "search": "Tìm tên, mô tả hoặc PID",
+  "control": {
+    "start": "Khởi động dịch vụ",
+    "stop": "Dừng dịch vụ",
+    "restart": "Khởi động lại dịch vụ",
+    "openConsoleTitle": "Mở trình quản lý Services của Windows"
+  },
+  "menu": {
+    "startType": "Kiểu khởi động: {type}"
+  },
+  "delete": {
+    "title": "Xóa dịch vụ {name}?",
+    "body": "Dịch vụ {service} và các cài đặt của nó sẽ bị xóa. Hành động này không thể hoàn tác; các tệp chương trình của dịch vụ vẫn được giữ lại.",
+    "running": "Dịch vụ chưa dừng hẳn; Windows sẽ xóa nó ngay khi dừng.",
+    "system": "Tệp thực thi của dịch vụ nằm trong thư mục Windows. Việc xóa dịch vụ này có thể làm hỏng các tính năng hệ thống hoặc khiến Windows không thể khởi động.",
+    "done": "Đã xóa dịch vụ {name}.",
+    "pending": "Dịch vụ {name} đã được đánh dấu để xóa. Windows sẽ xóa nó sau khi dừng hẳn và không còn chương trình nào sử dụng.",
+    "error": {
+      "accessDenied": "Bị từ chối quyền truy cập: không thể xóa dịch vụ {name}. Hãy bật dịch vụ đặc quyền trong Cài đặt, hoặc chạy Argus với quyền quản trị viên.",
+      "notFound": "Không tìm thấy dịch vụ {name}.",
+      "refused": "Không thể xóa dịch vụ {name}.",
+      "serviceOutdated": "Bị từ chối quyền truy cập: không thể xóa dịch vụ {name}. Phiên bản dịch vụ đặc quyền không tương thích; hãy cập nhật dịch vụ và thử lại.",
+      "generic": "Không thể xóa dịch vụ {name}: {error}",
+      "accessDeniedPrivileged": "Windows đã từ chối yêu cầu xóa dịch vụ “{name}”. Windows hoặc phần mềm bảo mật có thể đang bảo vệ dịch vụ này."
+    }
+  },
+  "copied": {
+    "name": "tên dịch vụ"
+  },
+  "column": {
+    "display": "Dịch vụ",
+    "startType": "Kiểu khởi động",
+    "description": "Mô tả"
+  },
+  "loading": "Đang đọc danh sách dịch vụ…",
+  "noMatch": "Không có dịch vụ nào phù hợp",
+  "clearFilter": "Xóa bộ lọc",
+  "summary": "{running} / {total} đang chạy",
+  "manageHint": "Việc quản lý hầu hết các dịch vụ yêu cầu dịch vụ đặc quyền hoặc quyền quản trị viên.",
+  "packaged": {
+    "title": "Thay đổi kiểu khởi động trong registry?",
+    "body": "Windows đã từ chối thay đổi kiểu khởi động đối với dịch vụ đóng gói “{name}”. Argus có thể lưu “{type}” trực tiếp vào khóa registry của dịch vụ.\n\nDanh sách dịch vụ sẽ hiển thị khi cần khởi động lại Windows. Một bản cập nhật ứng dụng có thể khôi phục kiểu khởi động trước đó.",
+    "confirm": "Ghi vào registry",
+    "done": "Đã ghi kiểu khởi động vào registry."
+  },
+  "error": {
+    "accessDenied": "Bị từ chối quyền đối với dịch vụ “{name}”. Hãy bật dịch vụ đặc quyền trong Cài đặt hoặc chạy Argus với quyền quản trị viên.",
+    "notFound": "Không tìm thấy dịch vụ {name}.",
+    "refused": "Argus không thể thay đổi dịch vụ {name}.",
+    "serviceOutdated": "Không thể thay đổi dịch vụ {name}: bị từ chối quyền truy cập. Phiên bản dịch vụ đặc quyền không tương thích; hãy cập nhật dịch vụ và thử lại.",
+    "accessDeniedPrivileged": "Windows đã từ chối thay đổi đối với dịch vụ “{name}”. Windows hoặc phần mềm bảo mật có thể đang bảo vệ dịch vụ này."
+  },
+  "failed": {
+    "start": "Không thể khởi động dịch vụ {name}: {error}",
+    "stop": "Không thể dừng dịch vụ {name}: {error}",
+    "restart": "Không thể khởi động lại dịch vụ {name}: {error}",
+    "startType": "Không thể thay đổi kiểu khởi động của dịch vụ {name}: {error}"
+  },
+  "cause": {
+    "notFound": "Không tìm thấy dịch vụ.",
+    "refused": "Argus không cho phép thao tác này trên dịch vụ.",
+    "accessDeniedPrivileged": "Windows đã từ chối thao tác. Windows hoặc phần mềm bảo mật có thể đang bảo vệ dịch vụ này."
+  }
+}
