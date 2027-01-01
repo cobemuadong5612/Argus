@@ -1,1 +1,57 @@
-
+{
+  "endAll": "Kết thúc tất cả",
+  "end": {
+    "title": "Kết thúc {name}?",
+    "body": "PID {pid}. Dữ liệu chưa lưu sẽ bị mất.",
+    "done": "Đã kết thúc {name}.",
+    "failed": "Không thể kết thúc {name}. {error}",
+    "error": {
+      "critical": "Đây là tiến trình hệ thống quan trọng. Việc kết thúc nó sẽ làm Windows gặp sự cố, nên thao tác đã bị chặn.",
+      "criticalityUnknown": "Argus không thể kiểm tra xem đây có phải là tiến trình hệ thống quan trọng hay không, nên thao tác đã bị chặn."
+    }
+  },
+  "endGroup": {
+    "body": {
+      "one": "{count} tiến trình của {name} sẽ bị kết thúc. Dữ liệu chưa lưu sẽ bị mất.",
+      "other": "Tất cả {count} tiến trình của {name} sẽ bị kết thúc. Dữ liệu chưa lưu sẽ bị mất."
+    },
+    "done": {
+      "one": "Đã kết thúc {count} tiến trình của {name}.",
+      "other": "Đã kết thúc {count} tiến trình của {name}."
+    },
+    "partial": "{error} ({count} chưa kết thúc)"
+  },
+  "endTree": {
+    "title": "Kết thúc cây tiến trình của {name}?",
+    "body": {
+      "one": "PID {pid} và tiến trình con của nó sẽ bị kết thúc. Dữ liệu chưa lưu sẽ bị mất.",
+      "other": "PID {pid} và {count} tiến trình con của nó sẽ bị kết thúc. Dữ liệu chưa lưu sẽ bị mất."
+    },
+    "bodyAlone": "PID {pid} không có tiến trình con nào. Chỉ tiến trình này sẽ bị kết thúc.",
+    "done": {
+      "one": "Đã kết thúc {count} tiến trình.",
+      "other": "Đã kết thúc {count} tiến trình."
+    },
+    "partial": {
+      "one": "Đã kết thúc {count} tiến trình; {failed} không thể kết thúc (bị từ chối quyền truy cập hoặc đã thoát).",
+      "other": "Đã kết thúc {count} tiến trình; {failed} không thể kết thúc (bị từ chối quyền truy cập hoặc đã thoát)."
+    },
+    "unchecked": "Đã kết thúc {count} tiến trình; {failed} chưa được kết thúc, bao gồm {unchecked} tiến trình không thể kiểm tra mức độ quan trọng.",
+    "failed": "Không thể kết thúc cây tiến trình của {name}. {error}"
+  },
+  "priority": {
+    "confirmTitle": "Đặt {name} ở mức ưu tiên Thời gian thực (Realtime)?",
+    "confirmBody": "Các tiến trình Thời gian thực chạy trước các tác vụ hệ thống. Nếu một tiến trình chiếm toàn bộ thời gian bộ xử lý, chuột và bàn phím có thể ngừng phản hồi.",
+    "confirm": "Đặt thành Thời gian thực",
+    "failed": "Không thể thay đổi mức ưu tiên của {name}. {error}",
+    "downgraded": "Mức ưu tiên Thời gian thực cần quyền quản trị viên, nên đã được đặt thành Cao (High) thay thế.",
+    "partial": {
+      "one": "Đã thay đổi mức ưu tiên của {count} tiến trình; {failed} không thể thay đổi (bị từ chối quyền truy cập hoặc đã thoát).",
+      "other": "Đã thay đổi mức ưu tiên của {count} tiến trình; {failed} không thể thay đổi (bị từ chối quyền truy cập hoặc đã thoát)."
+    },
+    "done": "Mức ưu tiên của {name} đã được đặt thành “{priority}”."
+  },
+  "ioPriority": {
+    "failed": "Không thể thay đổi mức ưu tiên I/O của {name}. {error}",
+    "partial": {
+      "one": "Đã thay đổi mức ưu tiên I/O của {
