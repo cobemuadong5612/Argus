@@ -1,1 +1,17 @@
-
+{
+  "missing": "—",
+  "uptime": {
+    "days": "{days}n {hours}g",
+    "hours": "{hours}g {minutes}p",
+    "minutes": "{minutes}p {seconds}s"
+  },
+  "uptimeExact": "{days}<u>n</u> {clock}",
+  "sinceBoot": "Khi khởi động hệ thống",
+  "monthDay": "{day} {month}",
+  "monthNames": "Thg1 Thg2 Thg3 Thg4 Thg5 Thg6 Thg7 Thg8 Thg9 Thg10 Thg11 Thg12",
+  "dateTime": "{date}, {time}",
+  "range": {
+    "times": "{from} – {to}",
+    "dates": "{from} – {to}"
+  }
+}
