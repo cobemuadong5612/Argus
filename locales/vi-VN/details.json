@@ -1,1 +1,108 @@
-
+{
+  "deselect": "Bỏ chọn",
+  "resize": "Thay đổi kích thước ngăn chi tiết",
+  "overview": {
+    "title": "Máy tính này",
+    "hide": "Ẩn thông số kỹ thuật PC",
+    "show": "Hiện thông số kỹ thuật PC",
+    "copy": "Sao chép thông số kỹ thuật PC dạng văn bản",
+    "copyWhat": "thông số kỹ thuật PC",
+    "copyPart": "{kind}: {name}",
+    "selectTip": "Chọn một ứng dụng hoặc tiến trình để xem chi tiết. Chọn lại để bỏ chọn.",
+    "closeTip": "Dùng {icon} trên thanh công cụ trang để thu gọn ngăn.",
+    "tips": "Mẹo",
+    "tipsDismiss": "Không hiển thị mẹo nữa",
+    "cpu": "Bộ xử lý",
+    "cores": {
+      "one": "{count} nhân",
+      "other": "{count} nhân"
+    },
+    "hybrid": " ({performance} nhân P + {efficiency} nhân E)",
+    "hybridLp": " ({performance} nhân P + {efficiency} nhân E + {lowPower} nhân LP E)",
+    "hybridLpOnly": " ({performance} nhân P + {lowPower} nhân LP E)",
+    "threads": {
+      "one": "{count} luồng",
+      "other": "{count} luồng"
+    },
+    "base": "Cơ bản {speed}",
+    "slots": "Đã dùng {used} / {total} khe cắm",
+    "disk": "Lưu trữ",
+    "gpu": "Đồ họa",
+    "vram": "{size} bộ nhớ chuyên dụng",
+    "sharedMemory": "Dùng bộ nhớ dùng chung",
+    "battery": "Pin",
+    "designed": "Dung lượng thiết kế {capacity}",
+    "health": "Tình trạng pin {percent}%"
+  },
+  "exited": {
+    "title": "Tiến trình đã thoát"
+  },
+  "group": {
+    "count": {
+      "one": "{count} tiến trình",
+      "other": "{count} tiến trình"
+    },
+    "earliest": "Khởi chạy đầu tiên",
+    "members": "Tiến trình ({count})",
+    "open": "Hiện chi tiết của PID {pid}"
+  },
+  "services": "Dịch vụ đang chạy ({count})",
+  "tasks": "Tác vụ ({count})",
+  "section": {
+    "process": "Tiến trình",
+    "resources": "Tài nguyên",
+    "totals": "Tổng cộng",
+    "location": "Vị trí tệp",
+    "commandLine": "Dòng lệnh",
+    "version": "Phiên bản và chữ ký"
+  },
+  "parent": "Tiến trình cha",
+  "parentLink": "{name} ({pid})",
+  "noParent": "Không có (PID {pid})",
+  "started": "Bắt đầu",
+  "cpuTime": "Thời gian CPU",
+  "user": "Tên người dùng",
+  "integrity": "Tính toàn vẹn",
+  "integrityLevel": {
+    "untrusted": "Không tin cậy",
+    "low": "Thấp",
+    "medium": "Trung bình",
+    "mediumPlus": "Trung bình cao",
+    "high": "Cao (nâng quyền)",
+    "system": "Hệ thống",
+    "protected": "Được bảo vệ"
+  },
+  "architecture": "Kiến trúc",
+  "arch": {
+    "x64": "64-bit (x64)",
+    "x86": "32-bit (x86)",
+    "arm64": "ARM64",
+    "arm": "ARM"
+  },
+  "priority": "Mức ưu tiên",
+  "session": "Phiên",
+  "privateWs": "Tập làm việc riêng (Private WS)",
+  "workingSet": "Tập làm việc (Working set)",
+  "commit": "Kích thước cam kết (Commit)",
+  "peak": " (đỉnh {value})",
+  "inBrackets": " ({text})",
+  "contextSwitches": "Chuyển đổi ngữ cảnh",
+  "pageFaults": "Lỗi trang",
+  "eventRate": "{value}/giây",
+  "hardFaultRate": " (cứng: {value}/giây)",
+  "hardFaults": " (cứng: {value})",
+  "operationRate": " ({value} thao tác/giây)",
+  "operations": " ({value} thao tác)",
+  "gpuEngine": " ({engine})",
+  "gpuDedicated": "Bộ nhớ GPU chuyên dụng",
+  "gpuShared": "Bộ nhớ GPU dùng chung",
+  "powerTrend": "{level} · xu hướng: {trend}",
+  "netNeedsAdmin": "Chạy Argus với quyền quản trị viên để xem",
+  "threads": "Luồng",
+  "handles": "Handle",
+  "noAccess": "Dòng lệnh và thông tin người dùng không khả dụng với quyền hiện tại. Hãy thử chạy Argus với quyền quản trị viên.",
+  "product": "Sản phẩm",
+  "version": "Phiên bản",
+  "copy": {
+    "action": "Sao chép chi tiết (Ctrl+Shift+C)",
+    "heading": "[{name
